@@ -1,0 +1,21 @@
+{
+  "name": "pocketbase-setup-utils",
+  "version": "1.0.0",
+  "description": "Utility scripts for setting up PocketBase collections",
+  "main": "setup-pocketbase.js",
+  "scripts": {
+    "setup:pocketbase": "node setup-pocketbase.js"
+  },
+  "dependencies": {
+    "pocketbase": "^0.21.1",
+    "dotenv": "^16.3.1"
+  },
+  "keywords": [
+    "pocketbase",
+    "setup",
+    "collections"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}

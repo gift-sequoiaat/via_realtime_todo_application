@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  pocketbase:
+    build:
+      context: .
+      dockerfile: Dockerfile.pocketbase
+    container_name: pocketbase-app
+    ports:
+      - "8080:8080"
+    volumes:
+      - pocketbase_data:/pb/pb_data
+
+    environment:
+      - POCKETBASE_ADMIN_EMAIL=admin@example.com
+      - POCKETBASE_ADMIN_PASSWORD=your_secure_password
+    restart: unless-stopped
+    networks:
+      - pocketbase-network
+
+volumes:
+  pocketbase_data:
+    driver: local
+
+networks:
+  pocketbase-network:
+    driver: bridge
